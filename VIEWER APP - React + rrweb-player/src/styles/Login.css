@@ -1,0 +1,128 @@
+.login-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 2rem;
+  background: radial-gradient(circle at top left, #dbeafe 25%, transparent 70%),
+    radial-gradient(circle at bottom right, #bfdbfe 25%, transparent 70%);
+}
+
+.login-card {
+  background: #fff;
+  max-width: 400px;
+  width: 100%;
+  padding: 3rem 2.5rem 2.5rem;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.illustration {
+  width: 100%;
+  max-height: 140px;
+  margin-bottom: 1.5rem;
+  object-fit: contain;
+  user-select: none;
+  pointer-events: none;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 0.25rem;
+  user-select: none;
+}
+
+input[type="email"],
+input[type="password"] {
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  border: 1.5px solid #d1d5db; /* light gray border */
+  border-radius: 12px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  outline-offset: 2px;
+}
+
+input[type="email"]:focus,
+input[type="password"]:focus {
+  border-color: #2563eb; /* bright blue */
+  box-shadow: 0 0 8px rgba(37, 99, 235, 0.4);
+}
+
+button.login-btn {
+  background-color: #2563eb;
+  color: white;
+  font-weight: 700;
+  font-size: 1.125rem;
+  padding: 0.85rem 0;
+  border: none;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 6px 12px rgba(37, 99, 235, 0.35);
+  user-select: none;
+}
+
+button.login-btn:hover,
+button.login-btn:focus-visible {
+  background-color: #1e40af;
+  box-shadow: 0 8px 20px rgba(30, 64, 175, 0.5);
+  outline: none;
+}
+
+button.signup-btn {
+  background: none;
+  border: none;
+  color: #2563eb;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  text-align: center;
+  padding: 0.5rem 0;
+  transition: color 0.25s ease;
+  user-select: none;
+}
+
+button.signup-btn:hover,
+button.signup-btn:focus-visible {
+  color: #1e40af;
+  outline: none;
+  text-decoration: underline;
+}
+
+.forgot-password {
+  font-size: 0.875rem;
+  color: #6b7280; /* gray-500 */
+  text-align: right;
+  user-select: none;
+  cursor: pointer;
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+.forgot-password:hover,
+.forgot-password:focus-visible {
+  color: #2563eb;
+  outline: none;
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .login-card {
+    padding: 2.5rem 1.5rem 2rem;
+    border-radius: 12px;
+    max-width: 100%;
+  }
+}

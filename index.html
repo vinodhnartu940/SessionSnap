@@ -1,0 +1,41 @@
+<!-- replay.html -->
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>RRWeb Session Replay</title>
+    <style>
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        height: 100%;
+        overflow: hidden;
+        background-color: black;
+      }
+      #replayer {
+        width: 100vw;
+        height: 100vh;
+      }
+    </style>
+    <script src="https://cdn.jsdelivr.net/npm/rrweb-player@latest/dist/index.js"></script>
+  </head>
+  <body>
+    <div id="replayer"></div>
+    <script>
+      fetch("server/recordings/737fd369-2793-40b6-95b2-b28aa3e02cf0.json")
+        .then((res) => res.json())
+        .then((events) => {
+          new rrwebPlayer({
+            target: document.getElementById("replayer"),
+            props: {
+              events,
+              autoPlay: true,
+              width: window.innerWidth,
+              height: window.innerHeight,
+            },
+          });
+        });
+    </script>
+  </body>
+</html>

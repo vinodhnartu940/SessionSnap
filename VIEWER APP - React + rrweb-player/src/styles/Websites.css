@@ -1,0 +1,52 @@
+.websites-page {
+  padding: 2rem;
+}
+
+.domain-form {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.domain-form input {
+  flex: 1;
+  padding: 0.5rem;
+  border-radius: 0.4rem;
+  border: 1px solid #ccc;
+}
+
+.domain-form button {
+  padding: 0.5rem 1rem;
+  border: none;
+  background: #4f46e5;
+  color: white;
+  border-radius: 0.4rem;
+  cursor: pointer;
+}
+
+.domain-list {
+  list-style: none;
+  padding: 0;
+}
+
+.domain-item {
+  background: #fff;
+  margin-bottom: 1rem;
+  padding: 1rem;
+  border-radius: 0.6rem;
+  display: flex;
+  justify-content: space-between;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.snippet-box {
+  margin-top: 2rem;
+}
+
+.snippet-box textarea {
+  width: 100%;
+  padding: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 0.6rem;
+  font-family: monospace;
+}

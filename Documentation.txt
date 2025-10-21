@@ -1,0 +1,1 @@
+1)Implemented web session recording using rrweb in React.js and enabled session replay in video format – completed.

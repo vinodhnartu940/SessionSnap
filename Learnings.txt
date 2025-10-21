@@ -1,0 +1,104 @@
+1)How to install MongoDB 8 on Windows 10/ Windows 11?
+https://www.youtube.com/watch?v=KYIOJrE3zjk
+
+
+1)Refresh the page the session getting stopped - working fine
+
+
+
+
+1)Arctecture or folder struacture in react js and node js.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+1)FindOne and exists method in mongoose 
+
+findOne return the whole record and exists return the boolen value.
+
+
+
+2)create() and save() methods in node js api?
+
+Absolutely! Here's a simple and beginner-friendly explanation of the difference between .create() and .save() in Mongoose, with easy examples:
+
+🔹 Model.create()
+👉 What it does:
+It creates and saves a document to the database in one step.
+
+✅ Example:
+js
+Copy
+Edit
+const Event = require('./models/event');
+
+Event.create({
+  type: "click",
+  path: "/home",
+  tag: "BUTTON"
+});
+✅ Use When:
+You have all the data ready.
+
+You just want to quickly insert it.
+
+🔸 new Model() + .save()
+👉 What it does:
+It creates the document, lets you edit or add more fields, and then you save it.
+
+✅ Example:
+js
+Copy
+Edit
+const Event = require('./models/event');
+
+const event = new Event({
+  type: "click"
+});
+
+// You can change or add fields before saving
+event.path = "/home";
+event.tag = "BUTTON";
+
+event.save();
+✅ Use When:
+You want to set values step-by-step.
+
+You need to modify data before saving it.
+
+🧠 Summary
+Feature	create()	new + .save()
+One-step save	✅ Yes	❌ No
+Add data later	❌ No	✅ Yes
+Bulk insert	✅ Yes (with array)	❌ No
+Easy to use	✅ Very	✅ Also easy, more flexible
+
+
+
+
+
+pending tasks:-
+
+1) installation status functionality.
+2) While browser closes the session not getting stored.
+
+
+
+
+
+Arctecture:-
+
+Store the session of the user - so store the required fiedls like device,os,browser, country like that.

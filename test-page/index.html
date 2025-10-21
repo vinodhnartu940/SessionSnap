@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>SessionSnap Auto Recording Test</title>
+  </head>
+  <body>
+    <h1>Test SessionSnap Auto Recording</h1>
+    <p>Try interacting on this page, recording will start automatically.</p>
+
+    <!-- Snippet to load recording script -->
+    <script>
+      (function (w, d, u) {
+        var script = d.createElement("script");
+        script.async = true;
+        script.src = u;
+        d.head.appendChild(script);
+      })(window, document, "recordSession.js");
+    </script>
+  </body>
+</html>
